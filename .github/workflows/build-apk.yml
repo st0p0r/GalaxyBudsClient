@@ -28,7 +28,7 @@ jobs:
         run: |
           dotnet publish GalaxyBudsClient.Android/GalaxyBudsClient.Android.csproj \
             -c Release \
-            -p:RuntimeIdentifiers=android-arm64 \ 
+            -p:RuntimeIdentifier=android-arm64 \ 
             -p:AndroidPackageFormat=apk \
             -p:AndroidKeyStore=true \
             -p:AndroidSigningKeyStore=../debug.keystore \
