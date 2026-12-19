@@ -20,14 +20,10 @@ jobs:
       - name: Install Android workload
         run: dotnet workload install android
 
-      - name: Restore dependencies
-        run: dotnet restore GalaxyBudsClient.Android/GalaxyBudsClient.Android.csproj
-
       - name: Build and Sign APK
         run: |
           dotnet publish GalaxyBudsClient.Android/GalaxyBudsClient.Android.csproj \
             -c Release \
-            -f net11.0-android \
             -p:AndroidPackageFormat=apk \
             -p:AndroidKeyStore=true \
             -p:AndroidSigningKeyStore=debug.keystore \
